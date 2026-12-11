@@ -2,7 +2,7 @@
 
 Formulário de cadastro de um petshop fictício com validação feita em JavaScript puro, sem bibliotecas. Os erros aparecem com mensagens em português conforme a pessoa sai de cada campo.
 
-> Projeto desenvolvido durante os cursos de JavaScript da Alura.
+> Projeto desenvolvido em abril de 2026, durante os cursos de JavaScript da Alura.
 
 **Veja funcionando:** https://mariaglx.github.io/doguito-validacao-formulario/cadastro.html
 
