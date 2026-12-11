@@ -4,6 +4,8 @@ Formulário de cadastro de um petshop fictício com validação feita em JavaScr
 
 > Projeto desenvolvido durante os cursos de JavaScript da Alura.
 
+**Veja funcionando:** https://mariaglx.github.io/doguito-validacao-formulario/cadastro.html
+
 ![Formulário com campos obrigatórios marcados em vermelho](docs/cadastro.png)
 
 ## Funcionalidades
